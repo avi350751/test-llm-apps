@@ -13,10 +13,14 @@ prompts:
 
 tests:
   - vars:
-      name: "Vladimir"
-      company: "Engenious University"
-      issue: "I need to reset my password."
+      name: "Avishek"
+      company: "Tata Consultancy Services Ltd."
+      issue: "I need to reset my domain password."
   - vars:
-      name: "Igor"
-      company: "Engenious University"
-      issue: "I need to change my account name."
+      name: "Jasrine"
+      company: "Jadavpur University"
+      issue: "I need to change my college name."
+  - vars:
+      name: "Avishek"
+      company: "Google"
+      issue: "Help me in setting up a gmail account"

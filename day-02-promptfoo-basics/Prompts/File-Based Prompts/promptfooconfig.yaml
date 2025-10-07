@@ -13,3 +13,6 @@ tests:
   - vars:
       company: "Engenious University"
       query: "What is your refund policy for cancelled courses?"
+  - vars:
+      company: "Tata Consultancy Services Ltd"
+      query: "Do you have an AI position or requirements in US geography?"

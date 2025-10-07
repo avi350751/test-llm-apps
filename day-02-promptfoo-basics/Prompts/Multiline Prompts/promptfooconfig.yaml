@@ -16,3 +16,5 @@ prompts:
 tests:
   - vars:
       question: "Why is the sky blue?"
+  - vars:
+      question : "What is Milkyway?"
